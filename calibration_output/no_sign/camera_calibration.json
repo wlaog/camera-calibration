@@ -1,0 +1,107 @@
+{
+  "camera_name": "no_sign",
+  "image_dir": "mycamera/no_sign",
+  "image_size": {
+    "width": 1920,
+    "height": 1200
+  },
+  "pattern_inner_corners": {
+    "cols": 9,
+    "rows": 6
+  },
+  "square_size_m": 0.024,
+  "used_image_count": 22,
+  "failed_image_count": 0,
+  "rms": 0.4806036203441137,
+  "mean_reprojection_error_px": 0.4806028006528979,
+  "camera_matrix": [
+    [
+      1417.0767626943154,
+      0.0,
+      938.5515849702887
+    ],
+    [
+      0.0,
+      1417.9578533870535,
+      548.9908795962938
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    -0.17605481243290808,
+    0.1424544408822621,
+    -0.000618162243405114,
+    -0.0002070462411947965,
+    -0.048952128145256124
+  ],
+  "meta_json_cam_intrinsics_raw": [
+    [
+      1417.0767626943154,
+      0.0,
+      938.5515849702887
+    ],
+    [
+      0.0,
+      1417.9578533870535,
+      548.9908795962938
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "used_images": [
+    "mycamera/no_sign/Image_20260522172003210.bmp",
+    "mycamera/no_sign/Image_20260522172011098.bmp",
+    "mycamera/no_sign/Image_20260522172020118.bmp",
+    "mycamera/no_sign/Image_20260522172034042.bmp",
+    "mycamera/no_sign/Image_20260522172049618.bmp",
+    "mycamera/no_sign/Image_20260522172053922.bmp",
+    "mycamera/no_sign/Image_20260522172101494.bmp",
+    "mycamera/no_sign/Image_20260522172104238.bmp",
+    "mycamera/no_sign/Image_20260522172110410.bmp",
+    "mycamera/no_sign/Image_20260522172120814.bmp",
+    "mycamera/no_sign/Image_20260522172125426.bmp",
+    "mycamera/no_sign/Image_20260522172130306.bmp",
+    "mycamera/no_sign/Image_20260522172133634.bmp",
+    "mycamera/no_sign/Image_20260522172140334.bmp",
+    "mycamera/no_sign/Image_20260522172146606.bmp",
+    "mycamera/no_sign/Image_20260522172149406.bmp",
+    "mycamera/no_sign/Image_20260522172153662.bmp",
+    "mycamera/no_sign/Image_20260522172157406.bmp",
+    "mycamera/no_sign/Image_20260522172202962.bmp",
+    "mycamera/no_sign/Image_20260522172206822.bmp",
+    "mycamera/no_sign/Image_20260522172211178.bmp",
+    "mycamera/no_sign/Image_20260522172215638.bmp"
+  ],
+  "failed_images": [],
+  "per_view_reprojection_error_px": [
+    0.1443436565542324,
+    0.14072206432271375,
+    2.13909166891039,
+    0.12300175137132306,
+    0.17072802048321878,
+    0.1168785647392734,
+    0.13240590970157193,
+    0.20846092284626888,
+    0.16481652216379758,
+    0.14774586465007652,
+    0.2525334599424765,
+    0.1681087856182509,
+    0.21365851694142526,
+    0.20312884968488226,
+    0.1336967415801954,
+    0.09038065364505939,
+    0.1147836432856908,
+    0.11237157228971312,
+    0.1385357957810434,
+    0.1314344227543024,
+    0.10542153189752555,
+    0.1374680956819909
+  ]
+}

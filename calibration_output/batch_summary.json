@@ -1,0 +1,229 @@
+{
+  "root_dir": "mycamera",
+  "square_size_m": 0.024,
+  "camera_count": 6,
+  "cameras": [
+    {
+      "camera_name": "10",
+      "status": "ok",
+      "image_size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "used_image_count": 14,
+      "failed_image_count": 1,
+      "rms": 0.1406749453311862,
+      "mean_reprojection_error_px": 0.14067466240535953,
+      "camera_matrix": [
+        [
+          1193.2665335403487,
+          0.0,
+          968.647669744322
+        ],
+        [
+          0.0,
+          1194.7782946975858,
+          485.7581807179299
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion_coefficients": [
+        -0.384016426703414,
+        0.1876266936528115,
+        0.0007603810493887199,
+        0.00218416220366588,
+        -0.049353473188785316
+      ],
+      "result_json": "calibration_output/10/camera_calibration.json"
+    },
+    {
+      "camera_name": "20",
+      "status": "ok",
+      "image_size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "used_image_count": 19,
+      "failed_image_count": 1,
+      "rms": 0.11096121169112598,
+      "mean_reprojection_error_px": 0.11096203281540856,
+      "camera_matrix": [
+        [
+          2754.1441221477967,
+          0.0,
+          995.2277152207301
+        ],
+        [
+          0.0,
+          2756.5950487187897,
+          505.8049932471274
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion_coefficients": [
+        -0.08343804975745685,
+        0.4589548633637662,
+        -0.0013772394747896234,
+        -0.001285949168474853,
+        -1.5664074171532334
+      ],
+      "result_json": "calibration_output/20/camera_calibration.json"
+    },
+    {
+      "camera_name": "30",
+      "status": "ok",
+      "image_size": {
+        "width": 1920,
+        "height": 1080
+      },
+      "used_image_count": 15,
+      "failed_image_count": 0,
+      "rms": 0.12578284336826903,
+      "mean_reprojection_error_px": 0.1257829748703247,
+      "camera_matrix": [
+        [
+          2880.3925782459205,
+          0.0,
+          940.759083030575
+        ],
+        [
+          0.0,
+          2885.5135445988453,
+          629.7944996754316
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion_coefficients": [
+        -0.04463320807267844,
+        -0.032605772515413946,
+        0.007652158013128949,
+        -0.004114532269339217,
+        0.8942525007608008
+      ],
+      "result_json": "calibration_output/30/camera_calibration.json"
+    },
+    {
+      "camera_name": "50",
+      "status": "ok",
+      "image_size": {
+        "width": 1920,
+        "height": 1200
+      },
+      "used_image_count": 13,
+      "failed_image_count": 0,
+      "rms": 0.5799942986961262,
+      "mean_reprojection_error_px": 0.5799942744278892,
+      "camera_matrix": [
+        [
+          1381.079900248806,
+          0.0,
+          959.8119026091553
+        ],
+        [
+          0.0,
+          1381.9376458027332,
+          602.6706985268997
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion_coefficients": [
+        -0.15064237353415788,
+        0.11366885840304337,
+        -1.1969554101400614e-05,
+        0.002234318054144559,
+        -0.036534072595940145
+      ],
+      "result_json": "calibration_output/50/camera_calibration.json"
+    },
+    {
+      "camera_name": "60",
+      "status": "ok",
+      "image_size": {
+        "width": 1920,
+        "height": 1200
+      },
+      "used_image_count": 16,
+      "failed_image_count": 0,
+      "rms": 0.12220480312968642,
+      "mean_reprojection_error_px": 0.12220595896736461,
+      "camera_matrix": [
+        [
+          2242.629328780302,
+          0.0,
+          935.7442748808966
+        ],
+        [
+          0.0,
+          2245.8863978983736,
+          682.6376379326014
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion_coefficients": [
+        -0.198915131459104,
+        0.2637325598183855,
+        0.0014550532509310077,
+        0.0006496801685216405,
+        -0.3315401197289274
+      ],
+      "result_json": "calibration_output/60/camera_calibration.json"
+    },
+    {
+      "camera_name": "no_sign",
+      "status": "ok",
+      "image_size": {
+        "width": 1920,
+        "height": 1200
+      },
+      "used_image_count": 22,
+      "failed_image_count": 0,
+      "rms": 0.4806036203441137,
+      "mean_reprojection_error_px": 0.4806028006528979,
+      "camera_matrix": [
+        [
+          1417.0767626943154,
+          0.0,
+          938.5515849702887
+        ],
+        [
+          0.0,
+          1417.9578533870535,
+          548.9908795962938
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion_coefficients": [
+        -0.17605481243290808,
+        0.1424544408822621,
+        -0.000618162243405114,
+        -0.0002070462411947965,
+        -0.048952128145256124
+      ],
+      "result_json": "calibration_output/no_sign/camera_calibration.json"
+    }
+  ]
+}
